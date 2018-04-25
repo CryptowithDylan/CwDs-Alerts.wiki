@@ -14,11 +14,11 @@ Any errors/requests found please submit in the issues section found on our Githu
 **(Additional Things needed)**
  
 **Subscription to Trad3r D's Patreon:**
-* Founders Tier: $2.50 (Hard-capped 500 users or when open space available)
-* Basic Tier: $5.00 (Hard-capped 500 users or when open space available)
+* Founders Tier: $2.50 (Hard-capped at 500 users or when open space available)
+* Basic Tier: $5.00 (Hard-capped at 500 users or when open space available)
 
 *The above Tiers are exactly the same the only thing that is different is the price paid for the Signals monthly*
-* Professional Tier: $50 (Hard-capped 100 users or when open space available)
+* Professional Tier: $50 (Hard-capped at 100 users or when open space available)
 
 *Pro is capped at 100 users as we want to keep this community small and easily maintained with Pro Traders*
 

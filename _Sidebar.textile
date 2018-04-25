@@ -9,4 +9,4 @@
 
 **Sign Up Sheet**
 
-* "Signals form":
+* "Signals forms":https://github.com/Trad3r-D/Ds-Automated-Alerts/wiki/Google-Forms

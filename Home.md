@@ -1,4 +1,4 @@
-**Welcome to the Trader D's signals wiki!**
+# **Welcome to the Trad3r D's signals wiki!**
 
 Here you can find out how to set up the Trad3r D's Signals
 

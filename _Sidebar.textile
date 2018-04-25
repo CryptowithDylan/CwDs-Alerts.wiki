@@ -3,3 +3,4 @@
 **Setup Guides**
 
 * "Tradingview":https://github.com/Trad3r-D/Ds-Automated-Alerts/wiki/Tradingview
+* "Autoview":https://github.com/Trad3r-D/Ds-Automated-Alerts/wiki/Autoview

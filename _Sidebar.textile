@@ -2,4 +2,4 @@
 
 **Setup Guides**
 
-* 
+* "Tradingview":https://github.com/Trad3r-D/Ds-Automated-Alerts/wiki/Tradingview

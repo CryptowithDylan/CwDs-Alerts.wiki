@@ -9,7 +9,7 @@ Any errors/requests found please submit in the issues section found on our Githu
 ***For more information on how to become a Patron check out the link below***
 
 
- [Trad3r D's Patreon Page](https://www.patreon.com/Trad3rD)
+ [Crypto with Dylan's Patreon Page](https://www.patreon.com/cryptowithdylan)
 
 **(Additional Things needed)**
  

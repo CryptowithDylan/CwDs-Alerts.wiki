@@ -1,4 +1,4 @@
-# **Welcome to the Trad3r D's signals wiki!**
+# **Welcome to the Crypto with Dylan's alerts wiki!**
 
 Here you can find out how to set up the Trad3r D's Signals
 
@@ -13,7 +13,7 @@ Any errors/requests found please submit in the issues section found on our Githu
 
 **(Additional Things needed)**
  
-**Subscription to Trad3r D's Patreon:**
+**Subscription to Crypto with Dylan's Patreon:**
 * Founders Tier: $2.50 (Hard-capped at 500 users or when open space available)
 * Basic Tier: $5.00 (Hard-capped at 500 users or when open space available)
 

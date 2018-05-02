@@ -1,6 +1,6 @@
 # **Welcome to the Crypto with Dylan's alerts wiki!**
 
-Here you can find out how to set up the Trad3r D's Signals
+Here you can find out how to set up the Crypto with Dylan's Signals
 
 Any errors/requests found please submit in the issues section found on our Github.
 
